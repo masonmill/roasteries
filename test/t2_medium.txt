@@ -1,0 +1,2 @@
+# name  input  answer
+t2_medium data/t2_medium.in data/t2_medium.ans

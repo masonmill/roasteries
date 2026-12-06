@@ -1,0 +1,2 @@
+# name  input  answer
+t3_towns data/t3_towns.in data/t3_towns.ans
